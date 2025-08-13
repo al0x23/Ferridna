@@ -64,6 +64,8 @@ Runtime code bytes : 2363
 Method identifiers : 5 (first up to 5: ...)
 Link references    : none
 Deployable (as-is) : YES ✅
+
+
 ⚠️ Notes
 REVM deployment will be skipped if:
 
